@@ -49,7 +49,7 @@ const MinimalHeader: React.FC<MinimalHeaderProps> = ({ onSelectTab }) => {
           {/* Direct Action Buttons & Socials */}
           <div className="flex flex-wrap items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1yQQk4wJGgxMhe-zfMXijzPUuvV0PS29O/view?usp=sharing"
+              href="https://drive.google.com/file/d/1jIBLf-OPfl_zeA0N_LounRH5kxPz0kAL/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl hover:bg-indigo-700 shadow-sm transition-all cursor-pointer"

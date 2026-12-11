@@ -79,7 +79,7 @@ const SimpleOverview: React.FC<SimpleOverviewProps> = ({ onNavigateTab }) => {
 
           <div className="pt-3 border-t border-slate-200/70 flex flex-col gap-2">
             <a
-              href="https://drive.google.com/file/d/1yQQk4wJGgxMhe-zfMXijzPUuvV0PS29O/view?usp=sharing"
+              href="https://drive.google.com/file/d/1jIBLf-OPfl_zeA0N_LounRH5kxPz0kAL/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-2 px-3 bg-indigo-600 text-white rounded-xl text-xs font-bold text-center hover:bg-indigo-700 transition-colors flex items-center justify-center gap-1.5"

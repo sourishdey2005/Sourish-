@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   phone: "+91 9064648823",
   github: "https://github.com/sourishdey2005",
   linkedin: "https://www.linkedin.com/in/sourish-dey-20b170206",
-  resumeUrl: "https://drive.google.com/file/d/1KCLYSZnAoIFJuc5ZZdoHIzx6GuISTiaL/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1jIBLf-OPfl_zeA0N_LounRH5kxPz0kAL/view?usp=sharing",
   location: "Bhubaneswar, India",
   university: "Kalinga Institute of Industrial Technology (KIIT)"
 };
@@ -323,6 +323,63 @@ export const LEADERSHIP_ROLES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    title: "PRISM-Net — Physics-Informed Radiomic-Neural Cross-Attention Network",
+    description: "Leakage-audited, uncertainty-calibrated multi-stream framework for 4-class renal CT pathology triage (Normal, Cyst, Tumor, Stone) across 11,929 deduplicated slices grouped into 427 reconstructed patient studies.",
+    achievements: [
+      "Volumetric leakage audit across 4 architectures proved naive slice-level splitting leaks adjacent slices, inflating ResNet50 accuracy from 91.05% to 100.00% (+8.95%); enforced MD5 deduplication and 5-fold StratifiedGroupKFold over 427 studies.",
+      "Physics-informed 3-channel pseudo-HU stem, blind-acquisition FiLM conditioning and 12 differentiable spatial radiomic descriptors fused via Radiomic-Neural Cross-Attention.",
+      "5-fold OOF: 96.63% accuracy, 95.86% macro-F1, 0.9518 MCC, 0.9968 macro-AUROC; 0.0322 ECE with 95.09% conformal coverage and 97.15% decisive singleton diagnoses."
+    ],
+    stack: ["Python", "PyTorch", "timm", "ConvNeXt-V2", "Swin Transformer", "Scikit-learn", "OpenCV", "NumPy", "SciPy"],
+    domain: "Medical",
+    github: "https://github.com/sourishdey2005/CT-KIDNEY-PRISM-Net",
+    image: "https://raw.githubusercontent.com/sourishdey2005/CT-KIDNEY-PRISM-Net/main/fig3_pseudo_hu_decomposition.png",
+    banner: "https://raw.githubusercontent.com/sourishdey2005/CT-KIDNEY-PRISM-Net/main/fig3_pseudo_hu_decomposition.png",
+    chartData: [
+      { name: 'Accuracy', value: 96.6 },
+      { name: 'Macro-F1', value: 95.9 },
+      { name: 'Macro-AUROC', value: 99.7 }
+    ]
+  },
+  {
+    title: "CAMS-Net — Contrast-Aware Multi-Scale Network",
+    description: "Lightweight transfer-learning framework for low-resource, smartphone-based binary triage (Benign vs. Malignant) of oral potentially malignant disorders (OPMDs) and oral squamous cell carcinoma (OSCC) across 323 unique patient cases.",
+    achievements: [
+      "Dual-path CIELAB-CLAHE preprocessing with a learned contrast-aware gate that suppresses over-enhancement noise on well-lit intraoral captures.",
+      "Selective layer recalibration plus a morphology-aware auxiliary head over LBP, Gabor, Sobel and FFT descriptors, fully detached at inference for zero latency overhead.",
+      "Patient-disjoint 5-fold: 0.923 ROC-AUC, 87.62% accuracy and 91.05% sensitivity at tau* = 0.40; 25.4 MB INT8 model at 6.8 ms/img on an NVIDIA T4."
+    ],
+    stack: ["Python", "PyTorch", "ResNet50", "OpenCV", "Grad-CAM", "Scikit-learn", "SciPy"],
+    domain: "Medical",
+    github: "https://github.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network",
+    image: "https://raw.githubusercontent.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network/main/oral_cancer_grid_4x5_predicted.jpg",
+    banner: "https://raw.githubusercontent.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network/main/oral_cancer_grid_4x5_predicted.jpg",
+    chartData: [
+      { name: 'ROC-AUC', value: 92.3 },
+      { name: 'Sensitivity', value: 91.1 },
+      { name: 'Weighted F1', value: 87.8 }
+    ]
+  },
+  {
+    title: "ACLFormer-X — 2.5D ROI-Guided Transformer Ensemble",
+    description: "Parameter-efficient, leakage-free 2.5D hybrid vision-transformer pipeline for binary ACL injury screening (Healthy vs. Partial Tear / Full Rupture) from 917 volumetric 1.5T PD fat-suppressed knee MRI scans (909 unique patients).",
+    achievements: [
+      "Anatomically guided ACL corridor extraction (<3% of knee volume) resampled to 16 x 160 x 160 tensors, cutting memory footprint ~85% and accelerating forward passes ~4.2x.",
+      "EfficientNet-B0 slice encoder with a 2-layer, 8-head transformer, regularized via 3D MixUp, 3D CutMix and 3D Random Volume Erasing with EMA across 3 seeds.",
+      "Hold-out N = 183: 89.31% ROC-AUC, 83.72% PR-AUC and 80.00% sensitivity at 81.16% specificity; 180-250 ms per volume with 7-variant TTA on a Tesla T4."
+    ],
+    stack: ["Python", "PyTorch", "EfficientNet-B0", "1D Transformer", "SciPy", "Scikit-learn", "NumPy", "Grad-CAM"],
+    domain: "Medical",
+    github: "https://github.com/sourishdey2005/ACLFormer-X",
+    image: "https://raw.githubusercontent.com/sourishdey2005/ACLFormer-X/main/06_multi_planar_views.png",
+    banner: "https://raw.githubusercontent.com/sourishdey2005/ACLFormer-X/main/06_multi_planar_views.png",
+    chartData: [
+      { name: 'ROC-AUC', value: 89.3 },
+      { name: 'PR-AUC', value: 83.7 },
+      { name: 'Sensitivity', value: 80.0 }
+    ]
+  },
   {
     title: "BizSight AI",
     description: "Autonomous Business Intelligence & Anomaly Screening Platform integrating natural language querying with automated analytical pipeline generation and executive report synthesis.",

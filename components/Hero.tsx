@@ -139,7 +139,7 @@ const Hero: React.FC = () => {
               </a>
 
               <a 
-                href="https://drive.google.com/file/d/1yQQk4wJGgxMhe-zfMXijzPUuvV0PS29O/view?usp=sharing"
+                href="https://drive.google.com/file/d/1jIBLf-OPfl_zeA0N_LounRH5kxPz0kAL/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-7 py-3.5 text-sm font-bold text-slate-700 dark:text-slate-200 bg-white/80 dark:bg-slate-900/80 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 hover:border-primary-500/50 rounded-2xl transition-all backdrop-blur-md hover:-translate-y-0.5 active:translate-y-0 shadow-sm cursor-pointer"

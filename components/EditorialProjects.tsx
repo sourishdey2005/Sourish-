@@ -18,8 +18,59 @@ interface EditorialProject {
 
 const FEATURED_PROJECTS: EditorialProject[] = [
   {
-    id: 'bharat-terminal',
+    id: 'prism-net',
     number: '01',
+    name: 'PRISM-Net',
+    category: 'Physics-informed renal CT triage',
+    headline: 'Leakage-audited, conformal-calibrated cross-attention network for 4-class renal pathology',
+    description: 'Multi-stream deep learning framework for 4-class renal CT triage (Normal, Cyst, Tumor, Stone) across 11,929 deduplicated slices grouped into 427 reconstructed patient studies.',
+    bullets: [
+      'Volumetric leakage audit across 4 architectures exposed slice-level split inflation (+8.95% ResNet50 accuracy); enforced MD5 deduplication and 5-fold StratifiedGroupKFold over 427 studies.',
+      'Physics-informed 3-channel pseudo-HU stem, blind-acquisition FiLM conditioning and 12 differentiable radiomic descriptors fused via Radiomic-Neural Cross-Attention.',
+      '5-fold OOF: 96.63% accuracy, 95.86% macro-F1, 0.9518 MCC, 0.9968 macro-AUROC; 0.0322 ECE with 95.09% conformal coverage and 97.15% decisive singleton diagnoses.'
+    ],
+    stack: ['Python', 'PyTorch', 'timm', 'ConvNeXt-V2', 'Swin Transformer', 'Scikit-learn', 'OpenCV', 'NumPy', 'SciPy'],
+    github: 'https://github.com/sourishdey2005/CT-KIDNEY-PRISM-Net',
+    image: 'https://raw.githubusercontent.com/sourishdey2005/CT-KIDNEY-PRISM-Net/main/fig3_pseudo_hu_decomposition.png',
+    banner: 'https://raw.githubusercontent.com/sourishdey2005/CT-KIDNEY-PRISM-Net/main/fig3_pseudo_hu_decomposition.png'
+  },
+  {
+    id: 'cams-net',
+    number: '02',
+    name: 'CAMS-Net',
+    category: 'Point-of-care oral malignancy triage',
+    headline: 'Contrast-aware multi-scale network with INT8 edge deployment for OPMD/OSCC screening',
+    description: 'Lightweight transfer-learning framework for low-resource, smartphone-based binary triage (Benign vs. Malignant) of oral potentially malignant disorders and oral squamous cell carcinoma across 323 unique patient cases.',
+    bullets: [
+      'Dual-path CIELAB-CLAHE preprocessing with a learned contrast-aware gate that suppresses over-enhancement noise on well-lit intraoral captures.',
+      'Selective layer recalibration plus a morphology-aware auxiliary head over LBP, Gabor, Sobel and FFT descriptors — detached at inference for zero latency overhead.',
+      'Patient-disjoint 5-fold: 0.923 ROC-AUC, 87.62% accuracy and 91.05% sensitivity at τ* = 0.40; 25.4 MB INT8 model at 6.8 ms/img on an NVIDIA T4.'
+    ],
+    stack: ['Python', 'PyTorch', 'ResNet50', 'OpenCV', 'Grad-CAM', 'Scikit-learn', 'SciPy'],
+    github: 'https://github.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network',
+    image: 'https://raw.githubusercontent.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network/main/oral_cancer_grid_4x5_predicted.jpg',
+    banner: 'https://raw.githubusercontent.com/sourishdey2005/CAMS-Net-A-Contrast-Aware-Multi-Scale-Network/main/oral_cancer_grid_4x5_predicted.jpg'
+  },
+  {
+    id: 'aclformer-x',
+    number: '03',
+    name: 'ACLFormer-X',
+    category: '2.5D transformer knee MRI screening',
+    headline: 'ROI-guided EfficientNet + 1D transformer ensemble with TTA and uncertainty escalation',
+    description: 'Parameter-efficient, leakage-free 2.5D hybrid vision-transformer pipeline for binary ACL injury screening (Healthy vs. Partial Tear / Full Rupture) from 917 volumetric 1.5T PD fat-suppressed knee MRI scans (909 unique patients).',
+    bullets: [
+      'Anatomically guided ACL corridor extraction (<3% of knee volume) resampled to 16 × 160 × 160 tensors, cutting memory ~85% and accelerating forward passes ~4.2×.',
+      'ImageNet-pretrained EfficientNet-B0 slice encoder with a 2-layer, 8-head transformer, regularized via 3D MixUp, 3D CutMix and 3D Random Volume Erasing with EMA across 3 seeds.',
+      'Hold-out N = 183: 89.31% ROC-AUC, 83.72% PR-AUC and 80.00% sensitivity at 81.16% specificity; 180–250 ms per volume with 7-variant TTA on a Tesla T4.'
+    ],
+    stack: ['Python', 'PyTorch', 'EfficientNet-B0', '1D Transformer', 'SciPy', 'Scikit-learn', 'NumPy', 'Grad-CAM'],
+    github: 'https://github.com/sourishdey2005/ACLFormer-X',
+    image: 'https://raw.githubusercontent.com/sourishdey2005/ACLFormer-X/main/06_multi_planar_views.png',
+    banner: 'https://raw.githubusercontent.com/sourishdey2005/ACLFormer-X/main/06_multi_planar_views.png'
+  },
+  {
+    id: 'bharat-terminal',
+    number: '04',
     name: 'Bharat Terminal',
     category: 'Desktop financial market terminal',
     headline: 'Multi-threaded interactive charting, multi-source failover & offline price inference',
@@ -37,7 +88,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'krishinet-vlm',
-    number: '02',
+    number: '05',
     name: 'KrishiNet-VLM',
     category: 'Vision-language crop disease classification',
     headline: '4-bit QLoRA fine-tune of SmolVLM-500M across 21 crop disease classes',
@@ -54,7 +105,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'hawkeye-alpha',
-    number: '03',
+    number: '06',
     name: 'HawkEye Alpha',
     category: 'High-frequency order flow & alpha engine',
     headline: 'Self-exciting order flow intelligence, point-process intensity & ML alpha forecasting',
@@ -72,7 +123,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'ankahee',
-    number: '04',
+    number: '07',
     name: 'Ankahee',
     category: 'Ephemeral social platform & AI sentiment',
     headline: 'Zero-footprint data lifecycles, sub-100ms reactive subscriptions & Genkit AI sentiment',
@@ -90,7 +141,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'quantdcx',
-    number: '05',
+    number: '08',
     name: 'QuantDCX',
     category: 'Real-time crypto market & order book terminal',
     headline: 'Microstructure order book depth, SciPy SLSQP allocation & multi-token correlation',
@@ -108,7 +159,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'eigenportfolio',
-    number: '06',
+    number: '09',
     name: 'EigenPortfolio Terminal',
     category: 'Quantitative finance & random matrix theory',
     headline: 'Covariance matrix denoising via Random Matrix Theory & portfolio optimization',
@@ -126,7 +177,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'arthgyan',
-    number: '07',
+    number: '10',
     name: 'ArthGyan',
     category: 'Technical analysis & market intelligence',
     headline: 'Multi-asset quantitative indicators, momentum analytics & market regime models',
@@ -144,7 +195,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'arthadrishti',
-    number: '08',
+    number: '11',
     name: 'ArthaDrishti',
     category: 'Bayesian asset allocation & financial RAG',
     headline: 'Black–Litterman allocation framework & retrieval-augmented financial intelligence',
@@ -162,7 +213,7 @@ const FEATURED_PROJECTS: EditorialProject[] = [
   },
   {
     id: 'bizsight',
-    number: '09',
+    number: '12',
     name: 'BizSight Analytics',
     category: 'Enterprise data platform & BI telemetry',
     headline: 'High-throughput ETL pipelines, automated SQL validation & executive telemetry',

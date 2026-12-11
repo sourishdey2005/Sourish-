@@ -430,10 +430,10 @@ const App: React.FC = () => {
             index="04"
             eyebrow="Selected work"
             title={<>Technical projects</>}
-            description="Quantitative finance engines, order-book terminals, plant-disease vision models, LLM infrastructure, and Bayesian portfolio optimizers."
+            description="Medical imaging AI, quantitative finance engines, order-book terminals, plant-disease vision models, LLM infrastructure, and Bayesian portfolio optimizers."
             aside={
               <span className="font-condensed text-[10px] uppercase tracking-[0.24em] text-stone-500 border border-white/10 rounded-full px-4 py-2 self-start lg:self-auto">
-                Scroll to stack &bull; 9 systems
+                Scroll to stack &bull; 12 systems
               </span>
             }
           />

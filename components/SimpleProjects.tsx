@@ -7,7 +7,7 @@ const SimpleProjects: React.FC = () => {
   const [filter, setFilter] = useState<ProjectDomain | 'All'>('All');
   const [selectedProject, setSelectedProject] = useState<ProjectType | null>(null);
 
-  const filterOptions: (ProjectDomain | 'All')[] = ['All', 'NLP', 'ML', 'Cloud', 'Finance', 'IoT'];
+  const filterOptions: (ProjectDomain | 'All')[] = ['All', 'Medical', 'NLP', 'ML', 'Cloud', 'Finance', 'IoT'];
   const filteredProjects = PROJECTS.filter(p => filter === 'All' || p.domain === filter);
 
   return (
